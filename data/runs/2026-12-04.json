@@ -1,0 +1,49 @@
+[
+ {
+  "command": "daily",
+  "started_at": "2026-12-04T11:04:23Z",
+  "status": "ok",
+  "collect": {
+   "queries": 27,
+   "repos": 14385,
+   "github_requests": 394
+  },
+  "baselines": {
+   "daily": {
+    "day": "2026-12-03",
+    "days": 1
+   },
+   "weekly": {
+    "day": "2026-11-27",
+    "days": 7
+   }
+  },
+  "classify": {
+   "classified": 10,
+   "refreshed": 0,
+   "pending": [],
+   "failures": {},
+   "aborted": null,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "calls": 10,
+     "prompt": 59779,
+     "completion": 11696
+    }
+   },
+   "total_labels": 603
+  },
+  "boards": {
+   "total": 100,
+   "daily": 50,
+   "weekly": 50,
+   "new": 50,
+   "categories": 7,
+   "listed_repos": 176,
+   "unclassified_listed": 0
+  },
+  "finished_at": "2026-12-04T11:23:00Z",
+  "duration_s": 1116,
+  "warnings": []
+ }
+]
