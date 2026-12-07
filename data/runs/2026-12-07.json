@@ -1,0 +1,54 @@
+[
+ {
+  "command": "daily",
+  "started_at": "2026-12-07T03:32:22Z",
+  "status": "ok",
+  "collect": {
+   "queries": 27,
+   "repos": 14280,
+   "github_requests": 389
+  },
+  "baselines": {
+   "daily": {
+    "day": "2026-12-06",
+    "days": 1
+   },
+   "weekly": {
+    "day": "2026-11-30",
+    "days": 7
+   }
+  },
+  "classify": {
+   "classified": 10,
+   "refreshed": 0,
+   "pending": [],
+   "failures": {},
+   "aborted": null,
+   "usage": {
+    "claude-sonnet-5-5": {
+     "calls": 12,
+     "prompt": 99459,
+     "completion": 6056
+    }
+   },
+   "total_labels": 632
+  },
+  "boards": {
+   "total": 100,
+   "daily": 50,
+   "weekly": 50,
+   "new": 50,
+   "categories": 7,
+   "listed_repos": 175,
+   "unclassified_listed": 0
+  },
+  "finished_at": "2026-12-07T03:50:26Z",
+  "duration_s": 1084,
+  "warnings": [
+   "WARNING agent_radar.classify: classify batch unparsable: ValueError",
+   "WARNING agent_radar.classify: classify batch unparsable: JSONDecodeError",
+   "WARNING agent_radar.classify: saved unparsable reply to /home/runner/work/agent-radar/agent-radar/out/classify-failures/20261207-035008-006229-dagoSte_squadra.txt",
+   "WARNING agent_radar.classify: classify attempt 1: 2 repos failed"
+  ]
+ }
+]
