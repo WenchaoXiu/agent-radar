@@ -1,37 +1,37 @@
 [
  {
   "command": "daily",
-  "started_at": "2026-12-01T10:56:56Z",
+  "started_at": "2026-12-08T07:44:45Z",
   "status": "ok",
   "collect": {
    "queries": 27,
-   "repos": 14225,
-   "github_requests": 389
+   "repos": 14332,
+   "github_requests": 388
   },
   "baselines": {
    "daily": {
-    "day": "2026-11-30",
+    "day": "2026-12-07",
     "days": 1
    },
    "weekly": {
-    "day": "2026-11-24",
+    "day": "2026-12-01",
     "days": 7
    }
   },
   "classify": {
-   "classified": 13,
+   "classified": 9,
    "refreshed": 0,
    "pending": [],
    "failures": {},
    "aborted": null,
    "usage": {
     "claude-sonnet-5-5": {
-     "calls": 13,
-     "prompt": 81270,
-     "completion": 17589
+     "calls": 9,
+     "prompt": 64755,
+     "completion": 4922
     }
    },
-   "total_labels": 570
+   "total_labels": 641
   },
   "boards": {
    "total": 100,
@@ -39,11 +39,11 @@
    "weekly": 50,
    "new": 50,
    "categories": 7,
-   "listed_repos": 174,
+   "listed_repos": 178,
    "unclassified_listed": 0
   },
-  "finished_at": "2026-12-01T11:21:34Z",
-  "duration_s": 1478,
+  "finished_at": "2026-12-08T08:03:45Z",
+  "duration_s": 1139,
   "warnings": []
  }
 ]
