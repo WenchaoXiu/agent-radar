@@ -1,0 +1,45 @@
+[
+ {
+  "command": "daily",
+  "started_at": "2026-12-13T09:41:09Z",
+  "status": "ok",
+  "collect": {
+   "queries": 27,
+   "repos": 14846,
+   "github_requests": 407
+  },
+  "baselines": {
+   "daily": {
+    "day": "2026-12-12",
+    "days": 1
+   },
+   "weekly": {
+    "day": "2026-12-06",
+    "days": 7
+   }
+  },
+  "classify": {
+   "classified": 0,
+   "refreshed": 0,
+   "pending": [],
+   "failures": {},
+   "aborted": "PermissionDeniedError (HTTP 403)",
+   "usage": {},
+   "total_labels": 641
+  },
+  "boards": {
+   "total": 100,
+   "daily": 50,
+   "weekly": 50,
+   "new": 50,
+   "categories": 7,
+   "listed_repos": 174,
+   "unclassified_listed": 14
+  },
+  "finished_at": "2026-12-13T09:56:34Z",
+  "duration_s": 925,
+  "warnings": [
+   "ERROR agent_radar: classification aborted, unclassified repos stay listed: PermissionDeniedError (HTTP 403)"
+  ]
+ }
+]
