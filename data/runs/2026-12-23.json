@@ -1,20 +1,20 @@
 [
  {
   "command": "daily",
-  "started_at": "2026-12-16T09:52:03Z",
+  "started_at": "2026-12-23T02:25:18Z",
   "status": "ok",
   "collect": {
    "queries": 27,
-   "repos": 14946,
-   "github_requests": 413
+   "repos": 15329,
+   "github_requests": 423
   },
   "baselines": {
    "daily": {
-    "day": "2026-12-15",
+    "day": "2026-12-22",
     "days": 1
    },
    "weekly": {
-    "day": "2026-12-09",
+    "day": "2026-12-16",
     "days": 7
    }
   },
@@ -33,11 +33,11 @@
    "weekly": 50,
    "new": 50,
    "categories": 7,
-   "listed_repos": 174,
-   "unclassified_listed": 28
+   "listed_repos": 173,
+   "unclassified_listed": 47
   },
-  "finished_at": "2026-12-16T10:12:41Z",
-  "duration_s": 1237,
+  "finished_at": "2026-12-23T02:42:07Z",
+  "duration_s": 1009,
   "warnings": [
    "ERROR agent_radar: classification aborted, unclassified repos stay listed: PermissionDeniedError (HTTP 403)"
   ]
